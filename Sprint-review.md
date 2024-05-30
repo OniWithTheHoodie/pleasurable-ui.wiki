@@ -10,12 +10,12 @@ De loading en successtate kan in de button komen te staan en niet eronder omdat 
  
 # Presentatie
 
-## Lesley Presentatie
+### Lesley Presentatie
 
 Ik heb de favorieten pagina en detail pagina laten zien. Ik heb laten zien hoe de ratings werkt en dat het ook opgeslagen wordt in Directus. Responsiveness van de pagina en hoe het eruit ziet op verschillende pagina en ook waar de data wordt opgeslagen.
 
  
-## Yu Jing presentatie
+### Yu Jing presentatie
 
 Ik liet mijn score pagina zien en een live demo met de ratings en notities waarin ze konden zien dat het werkt
 En ik heb de code laten zien van de post route en enhanced script.js hoe de code ongeveer werkt  dit zijn de aantekeningen die ik gemaakt heb dan heb je dit
