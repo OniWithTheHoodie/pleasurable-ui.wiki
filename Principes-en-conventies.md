@@ -31,4 +31,10 @@ prevent.default is gelukt waarbij de pagina niet verversed als de pagina ratings
 
 ![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/3262691d-9b18-492c-867f-8de9f8499706)
 
+## POSTEN
 
+via de server
+
+![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/cbd82db0-f5ce-4a87-9046-885c7b9e9f53)
+
+client side de post afhandelen
