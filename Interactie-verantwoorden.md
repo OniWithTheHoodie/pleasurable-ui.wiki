@@ -64,4 +64,6 @@ Nadat de ratings verzonden is krijg je een check dat het verzonden is na de post
 
 **Opgeslagen in de datebase**
 
+De ingevoerde rating wordt opgeslagen in Directus nadat het verzonden is
+
 ![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/e79e302f-45f0-4292-abfe-81735fb7e238)
