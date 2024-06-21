@@ -15,8 +15,15 @@ Ik heb branches, pull request en mergen toegepast. Ik heb samen met mijn klasgen
 ![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/08107d2f-1139-48d9-abe8-e82425bb1473)
 
 Ik heb ook proggresive enhancement toegepast als voorbeeld gebruik ik mijn ratings ik heb het met puur html en css gemaakt. doormiddel van radio buttons en daarna verder versterkt met javascript.
- 
+
+## Loading en succes state
+
 Loading, succes state was gelukt pleasurable en error state was niet helemaal goed gelukt jammer genoeg hopelijk sprint 12 wel. Alleen vind ik dit debetable omdat ik in de website die ik heb gemaakt met mijn klasgenoot krijgt de gebruiker een vink animatie dat pleasurable is om te zien omdat je weet dat je verzending is gelukt.
+
+![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/a535f5a3-18b6-4dc6-baca-c4cef045ee48)
+
+![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/6d176883-4784-49fb-a358-8dbd893696a1)
+
 
 ## Prevent.default
 
