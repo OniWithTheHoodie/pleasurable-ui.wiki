@@ -18,6 +18,10 @@ Ik heb ook proggresive enhancement toegepast als voorbeeld gebruik ik mijn ratin
  
 Loading, succes state was gelukt pleasurable en error state was niet helemaal goed gelukt jammer genoeg hopelijk sprint 12 wel. Alleen vind ik dit debetable omdat ik in de website die ik heb gemaakt met mijn klasgenoot krijgt de gebruiker een vink animatie dat pleasurable is om te zien omdat je weet dat je verzending is gelukt.
 
+## Prevent.default
+
 prevent.default is gelukt waarbij de pagina niet verversed als de pagina ratings verzonden is.
 
 ![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/3262691d-9b18-492c-867f-8de9f8499706)
+
+
