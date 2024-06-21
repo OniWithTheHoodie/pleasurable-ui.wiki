@@ -25,16 +25,12 @@ Loading, succes state was gelukt pleasurable en error state was niet helemaal go
 ![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/6d176883-4784-49fb-a358-8dbd893696a1)
 
 
-## Prevent.default
+## Prevent.default & POST(Server en client side)
 
-prevent.default is gelukt waarbij de pagina niet verversed als de pagina ratings verzonden is.
-
-![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/3262691d-9b18-492c-867f-8de9f8499706)
-
-## POSTEN
-
-via de server
+Ik heb een POST gedaan via de server en waar het client side wordt afgehandeld en ook prevent.default is gelukt waarbij de pagina niet ververst word als de pagina ratings verzonden is.
 
 ![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/cbd82db0-f5ce-4a87-9046-885c7b9e9f53)
 
-client side de post afhandelen
+![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/3262691d-9b18-492c-867f-8de9f8499706)
+
+
