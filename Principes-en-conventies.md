@@ -20,3 +20,4 @@ Loading, succes state was gelukt pleasurable en error state was niet helemaal go
 
 prevent.default is gelukt waarbij de pagina niet verversed als de pagina ratings verzonden is.
 
+![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/3262691d-9b18-492c-867f-8de9f8499706)
