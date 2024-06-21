@@ -51,9 +51,14 @@ Het is duidelijk wat er moet gebeuren.
 ![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/e6fbae48-a3f9-4d7c-a4b4-c846a5a7181a)
 
 **Loading state**
+
+Gebeurd als er een ster is geselecteerd krijg je een draai animatie voor de gebruiker om te laten zien dat er wat gebeurd met de post.
+
 ![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/d2f04f2e-bbd9-41ec-b01e-82aa32fb0ac9)
 
 **Succes state**
+
+Nadat de ratings verzonden is krijg je een check dat het verzonden is na de post goed voor de gebruiker om te weten dat het succesvol verlopen is.
 
 ![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/1bbac1f5-c7e0-4865-b1a4-7c9802135d3e)
 
