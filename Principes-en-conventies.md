@@ -12,6 +12,8 @@ Ook kregen wij prevent.default zodat de pagina zich niet ververst als er bijvoor
 
 Ik heb branches, pull request en mergen toegepast. Ik heb samen met mijn klasgenoot branches gemaakt en ook feature branches als er bijvoorbeeld bugs was bij het mergen om verder te werken en dat samen te brengen of als er een nieuwe component was dat vanuit de nieuwe merge te halen.
 
+![image](https://github.com/OniWithTheHoodie/pleasurable-ui/assets/144009897/08107d2f-1139-48d9-abe8-e82425bb1473)
+
 Ik heb ook proggresive enhancement toegepast als voorbeeld gebruik ik mijn ratings ik heb het met puur html en css gemaakt. doormiddel van radio buttons en daarna verder versterkt met javascript.
  
 Loading, succes state was gelukt pleasurable en error state was niet helemaal goed gelukt jammer genoeg hopelijk sprint 12 wel. Alleen vind ik dit debetable omdat ik in de website die ik heb gemaakt met mijn klasgenoot krijgt de gebruiker een vink animatie dat pleasurable is om te zien omdat je weet dat je verzending is gelukt.
